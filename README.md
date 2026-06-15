@@ -1,2 +1,43 @@
-# Text-Detection-Based-on-Color-Histogram-Image-Retrieval-and-Edge-Detection
-本实验旨在解决两个计算机视觉基础问题：图像检索和文字检测。图像检索通过计算颜色直方图特征和余弦相似度，实现以图搜图功能；文字检测采用颜色分割和边缘检测方法，对图像中的文字区域进行定位。实验使用北京交通大学提供的场景图像数据集，验证传统计算机视觉方法在实际场景中的应用效果。
+# Computer Vision Lab
+
+## Description
+This project contains two tasks: image retrieval and text detection.
+
+## File Structure
+```
+提交作业/
+├── 源代码/
+│   ├── retrieval.py          # Image retrieval code
+│   └── object_detection.py  # Text detection code
+└── 结果/
+    ├── retrieval_results/  # Image retrieval results (12 P@K curves)
+    └── detection_results/  # Text detection results (24 visualizations)
+```
+
+## Dependencies
+- Python 3.x
+- OpenCV
+- NumPy
+- scikit-learn
+- Matplotlib
+
+## How to Run
+### Image Retrieval
+python retrieval.py
+
+### Text Detection
+python object_detection.py
+
+## Results
+### Image Retrieval
+- P@20, P@40, P@60
+- 12 P@K curves
+
+### Text Detection
+- 24 visualizations (2 per category)
+- Green box: ground truth
+- Red box: prediction
+
+## Demo Video & Results
+演示视频和完整实验结果：https://pan.baidu.com/s/1e_TeyAPeNdUal2Zoo0WZvQ?pwd=bjtu 
+提取码: bjtu
